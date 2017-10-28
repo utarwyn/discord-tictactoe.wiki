@@ -34,7 +34,7 @@ If you want, you have another options that you can pass in this options object :
 | ------------- | ------------- | ------------- |
 | `api_token` | **REQUIRED** Your Discord's Bot API token | *-* |
 | `channel` | **REQUIRED** The Bot channel | *-* |
-| `command` | Command to start a game with another | `duel` |
+| `command` | Command to start a game with another (don't forget prefix **"!"**) | `duel` |
 | `auto_clear` | If you want to clear the channel between two games | `false` |
 | `messages` | An object to customize messages of the Bot | **see below** |
 
