@@ -23,7 +23,7 @@ And you just have to create the Bot like this:
 ```JavaScript
 new TicTacToe({
     api_token: "YOU DISCORD'S BOT API TOKEN HERE",
-    channel: "DEFAULT CHANNEL OF BOT"
+    channel: "CHANNEL OF BOT"
 });
 ```
 
@@ -57,7 +57,7 @@ new TicTacToe({
     channel: "tictactoe",
 
     command: "tictactoe",
-    autoClear: true,
+    auto_clear: true,
 
     messages: {
         welcome: "Welcome on my awesome Tic-Tac-Toe game !",
