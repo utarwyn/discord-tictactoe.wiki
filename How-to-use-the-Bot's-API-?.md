@@ -40,7 +40,7 @@ If you want, you have another options that you can pass in this options object :
 
 ### Custom messages?
 
-| Clé | Description | Default message |
+| Key | Description | Default message |
 | ------------- | ------------- | ------------- |
 | `welcome` | To welcome everybody | Welcome on Tic-Tac-Toe Discord's game ! |
 | `begin_game` | When a game have just begun | %player1% and %player2% have just begun a game! |
