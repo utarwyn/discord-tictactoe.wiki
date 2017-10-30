@@ -66,3 +66,22 @@ new TicTacToe({
     }
 });
 ```
+
+### And how to use a custom Discord Client ?
+
+It's possible!
+You have to set the hidden option `use_custom_bot` to **true** and call the method **bindToClient** on your tictactoe Object after that. An example:
+```JavaScript
+const Discord = require("discord.js");
+const TicTacToe = require("./tictactoe/Game.js");
+
+const bot = new Discord.Client();
+
+let tictactoe = new TicTacToe({
+    channel: "tictactoe",
+    use_custom_bot: true
+});
+
+tictactoe.bindToClient(bot);
+bot.login("YOUR API TOKEN HERE");
+```
