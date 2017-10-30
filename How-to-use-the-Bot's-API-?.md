@@ -70,7 +70,7 @@ new TicTacToe({
 ### And how to use a custom Discord Client ?
 
 It's possible!
-You have to set the hidden option `use_custom_bot` to **true** and call the method **bindToClient** on your tictactoe Object after that. An example:
+You must set the hidden option `use_custom_bot` to **true** and call the method **bindToClient** on your tictactoe object with your Discord client object. After, you can remove the `api_token` option. An example:
 ```JavaScript
 const Discord = require("discord.js");
 const TicTacToe = require("./tictactoe/Game.js");
