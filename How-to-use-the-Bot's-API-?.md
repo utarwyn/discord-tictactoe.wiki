@@ -43,6 +43,7 @@ If you want, you have another options that you can pass in this options object :
 | Key | Description | Default message |
 | ------------- | ------------- | ------------- |
 | `welcome` | To welcome everybody | Welcome on Tic-Tac-Toe Discord's game ! |
+| `waiting_opponent` | When a player type the duel command | %player% is ready for a duel! |
 | `begin_game` | When a game have just begun | %player1% and %player2% have just begun a game! |
 | `introduce_round` | To introduce a new round | It's %player%'s turn (%symbol%) ! |
 | `end_equality` | When nobody win the game | No winner! So sad! ☹️ |
