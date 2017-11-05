@@ -36,6 +36,8 @@ If you want, you have another options that you can pass in this options object :
 | `channel` | **REQUIRED** The Bot channel | *-* |
 | `command` | Command to start a game with another (users have to use **"!"** before the command) | `duel` |
 | `auto_clear` | If you want to clear the channel between two games | `false` |
+| `randomize_players` | If you want to randomize players before the game | `true` |
+| `inactivity_cooldown` | Inactivity cooldown before the game restarts (in seconds) | `600` |
 | `messages` | An object to customize messages of the Bot | **see below** |
 
 ### Custom messages?
