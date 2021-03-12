@@ -11,12 +11,10 @@ You can link the TicTacToe module to whatever your want thanks to custom events!
 Connect the TicTacToe bot:
 ```js
 const TicTacToe = require('discord-tictactoe');
-const bot = new TicTacToe({
-  token: 'YOUR_BOT_USER_TOKEN',
-  language: 'en',
-  command: '!ttt'
-}); 
-bot.connect().catch(() => console.error("Cannot connect TicTacToe bot"));
+const bot = new TicTacToe({ language: 'en', command: '!ttt' });
+
+bot.login('YOUR_BOT_TOKEN')
+  .then(() => console.log('TicTacToe bot is ready to be used.'));
 ```
 
 Usage:
