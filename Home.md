@@ -10,8 +10,7 @@ Created by **Utarwyn** and awesome contributors.
 
 ### Third party libraries
 
-* [discord.js](https://github.com/discordjs/discord.js) (v12.5.1)
-* [node-i18n](https://github.com/mashpie/i18n-node) (v0.13.2)
+* [discord.js](https://github.com/discordjs/discord.js) (v13.2.0)
 * [typescript](https://github.com/microsoft/TypeScript)
 * [eslint](https://github.com/eslint/eslint)
 * [jest](https://github.com/facebook/jest)
