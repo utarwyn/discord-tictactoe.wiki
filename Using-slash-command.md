@@ -1,6 +1,8 @@
 Starting from **version 2.2.0**, support for Discord slash commands has been added to the module! :+1:\
 Check more info about them in the following blog post: https://blog.discord.com/slash-commands-are-here-8db0a385d9e6
 
+> ⚠️ This feature is still in testing stage. Open an issue if you experimenting any issue with it!
+
 Module supports two options for handling slash command, choose the one you prefer!
 
 ## 1. Using internal command
