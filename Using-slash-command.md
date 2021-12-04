@@ -3,7 +3,7 @@ Check more info about them in the following blog post: https://blog.discord.com/
 
 Module supports two options for handling slash command, choose the one you prefer!
 
-## 1. Using internal command (v2.2+)
+## 1. Using internal command
 
 First you **must set** the value of configuration `slashCommand` with the name you want for the command, for example `tictactoe`.
 
