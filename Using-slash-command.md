@@ -5,7 +5,7 @@ Module supports two options for handling slash command, choose the one you prefe
 
 ## 1. Using internal command
 
-First you **must set** the value of configuration `slashCommand` with the name you want for the command, for example `tictactoe`.
+First you **must set** the value of configuration `slashCommand` with the name you want for the command, for example `tictactoe`. You can check [config.example.json](https://github.com/utarwyn/discord-tictactoe/blob/next/config/config.example.json) file if you want to see a configuration preview.
 
 ![Slash command final result](https://i.imgur.com/ZKT0tgr.png)
 
@@ -23,3 +23,36 @@ Use one of these commands to deploy or delete the slash command:
 
 ## 2. Using it with a custom handler
 
+A new method has been added to the module to programatically start a game from an interaction.\
+So, you can create a custom command but you will have to register it yourself.
+
+`handleInteraction(interaction, client)` [(source code here)](https://github.com/utarwyn/discord-tictactoe/blob/release/2.x/src/index.ts#L85-L93)
+
+A complete example with a slash command registered at bot startup and listening for interactions:
+```js
+const TicTacToe = require('discord-tictactoe');
+const Discord = require('discord.js');
+const client = new Discord.Client();
+const game = new TicTacToe({ language: 'en' });
+
+client.on('ready', () => {
+    // Register your command
+    client.api.applications(client.user.id)
+        .guilds('GUILD_ID')
+        .commands.post({
+            data: {
+                name: 'tictactoe',
+                description: 'Play tictactoe'
+            }
+        });
+
+    // Listening for interactions
+    client.ws.on('INTERACTION_CREATE', interaction => {
+        if (interaction.data.type === 1 && interaction.data.name === 'tictactoe') {
+            game.handleInteraction(interaction, client);
+        }
+    });
+});
+
+client.login('TOKEN');
+```
