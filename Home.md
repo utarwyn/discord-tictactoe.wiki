@@ -7,6 +7,7 @@ Created by **Utarwyn** and awesome contributors.
 
 * [Getting started](https://github.com/utarwyn/discord-tictactoe/blob/master/README.md#installation)
 * [Event handling system](https://github.com/utarwyn/discord-tictactoe/wiki/Event-handling-system)
+* [Using slash command](https://github.com/utarwyn/discord-tictactoe/wiki/Using-slash-command)
 
 ### Third party libraries
 
