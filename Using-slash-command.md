@@ -1,7 +1,8 @@
+> ⚠️ This page targets module versions **2.2.x** (LEGACY).\
+> ➡️ Are you using new module v3 with discord.js v13 support? [Check this dedicated page](https://github.com/utarwyn/discord-tictactoe/wiki/Version-3-guide#slash-commands).
+
 Starting from **version 2.2.0**, support for Discord slash commands has been added to the module! :+1:\
 Check more info about them in the following blog post: https://blog.discord.com/slash-commands-are-here-8db0a385d9e6
-
-> ⚠️ This feature is still in testing stage. Open an issue if you experimenting any issue with it!
 
 Module supports two options for handling slash command, choose the one you prefer!
 
