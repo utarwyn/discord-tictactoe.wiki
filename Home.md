@@ -8,7 +8,8 @@ Created by **Utarwyn** and awesome contributors.
 * [Getting started](https://github.com/utarwyn/discord-tictactoe/blob/master/README.md#installation)
 * [Version 3 guide](https://github.com/utarwyn/discord-tictactoe/wiki/Version-3-guide)
 * [Event handling system](https://github.com/utarwyn/discord-tictactoe/wiki/Event-handling-system)
-* [Using slash command in v2](https://github.com/utarwyn/discord-tictactoe/wiki/Using-slash-command)
+* [Using slash command in v3](https://github.com/utarwyn/discord-tictactoe/wiki/Using-slash-command)
+* [Using slash command in v2](https://github.com/utarwyn/discord-tictactoe/wiki/Using-slash-command-in-V2)
 
 ### Third party libraries
 
