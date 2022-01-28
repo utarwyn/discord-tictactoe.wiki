@@ -14,7 +14,7 @@ new TicTacToe({ language: 'en' })
    .then(() => console.log('TicTacToe bot is ready to be used.'));
 ```
 
-Use it with your own bot
+Use it with your own bot **(discord.js v13)**
 --------------------------
 
 ```javascript
