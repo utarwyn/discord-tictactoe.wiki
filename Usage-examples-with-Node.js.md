@@ -58,7 +58,12 @@ Handle interactions by your own (for commands) **(discord.js v13)**
 ```javascript
 const TicTacToe = require('discord-tictactoe');
 const Discord = require('discord.js');
-const client = new Discord.Client();
+const client = new Discord.Client({
+  intents: [
+    Discord.Intents.FLAGS.GUILDS,
+    Discord.Intents.FLAGS.GUILD_MESSAGES
+  ],
+});
 const game = new TicTacToe({ language: 'en', commandOptionName: 'user' });
 
 client.on('ready', () => {
