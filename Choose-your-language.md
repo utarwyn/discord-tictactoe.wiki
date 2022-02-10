@@ -25,5 +25,5 @@ Usage example:
 }
 ```
 
-Check [english language file](https://github.com/utarwyn/discord-tictactoe/blob/next/config/locales/en.json ) and copy its content based on your needs.\
+Check [english language file](https://github.com/utarwyn/discord-tictactoe/blob/next/config/locales/en.json ), copy its content and create a file by translate values based on your needs.\
 👋 Help me to make the module international by creating a PR with your language file! Thank you.
