@@ -22,8 +22,11 @@ Use one of these commands to deploy or delete the slash command:
 | ?tttdeploy  | Register slash command based on name you configured | Guild administrator |
 | ?tttdelete  | Delete registered slash command                     | Guild administrator |
 
-> ℹ️ **You want to use the legacy text command in parallel?**\
-> Fill the value of configuration key `textCommand` to what you need and it will be enabled.
+### What about the text command?
+
+You can use both commands in parallel or just one of them:
+* To enable text command, fill the value of configuration key `textCommand` to what you need.
+* And if you want to disable slash command support, set configuration value of `command` to an empty text. 
 
 ## 2. Using it with a custom handler
 
