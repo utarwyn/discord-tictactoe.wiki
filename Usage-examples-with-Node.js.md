@@ -34,6 +34,17 @@ new TicTacToe({ language: 'fr', gameBoardReactions: true })
 client.login('YOUR_BOT_TOKEN');
 ```
 
+Use text command instead of slash command **(discord.js v13)**
+--------------------------------------
+
+```javascript
+const TicTacToe = require('discord-tictactoe');
+// set "command" to an empty string and "textCommand" with prefix you want
+new TicTacToe({ textCommand: '-tictactoe', command: '' })
+   .login('YOUR_BOT_TOKEN')
+   .then(() => console.log('TicTacToe bot is ready to be used.'));
+```
+
 Handle messages by your own
 --------------------------
 
