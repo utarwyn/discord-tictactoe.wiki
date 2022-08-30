@@ -1,8 +1,8 @@
-> 🚀 This page targets module versions **3.x**.\
+> 🚀 This page targets module versions **3.x** and **4.x**.\
 > ➡️ Are you using legacy module version 2? [Check this dedicated page](https://github.com/utarwyn/discord-tictactoe/wiki/Using-slash-command-in-V2).
 
 **Version 3+** of the module fully supports Discord slash commands by default! ✅\
-Check more info about them in the following blog post: https://blog.discord.com/slash-commands-are-here-8db0a385d9e6
+Check more info about them in the following blog post: https://discord.com/blog/slash-commands-are-here
 
 Module supports two options for handling slash command, choose the one you prefer!
 
@@ -16,13 +16,18 @@ You can check [config.example.json](https://github.com/utarwyn/discord-tictactoe
 Start the bot and you are ready to go! But, why the slash command is not available yet?\
 You **must register it manually into your guild**. Find [more info here to know why](https://github.com/utarwyn/discord-tictactoe/issues/56#issuecomment-975412438).
 
-Use one of these commands to deploy or delete the slash command:
-| Command     | Description                                         | Needed rights       |
-| ----------- | --------------------------------------------------- | ------------------- |
-| ?tttdeploy  | Register slash command based on name you configured | Guild administrator |
-| ?tttdelete  | Delete registered slash command                     | Guild administrator |
+Mention the bot with one of these commands to deploy or delete the slash command:
+| Command    | Description                                         | Needed rights       |
+| ---------- | --------------------------------------------------- | ------------------- |
+| tttdeploy  | Register slash command based on name you configured | Guild administrator |
+| tttdelete  | Delete registered slash command                     | Guild administrator |
+
+> Example: `@TicTacToeBot tttdeploy` to deploy the command.
 
 ### What about the text command?
+
+> :warning: **You should no longer use text commands.** They are deprecated in the module from version 4.\
+> More info on Discord blog: https://discord.com/blog/welcome-to-the-new-era-of-discord-apps
 
 You can use both commands in parallel or just one of them:
 * To enable text command, fill the value of configuration key `textCommand` to what you need.
