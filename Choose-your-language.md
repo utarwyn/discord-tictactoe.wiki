@@ -31,7 +31,7 @@ Check [english language file](https://github.com/utarwyn/discord-tictactoe/blob/
 ## Provide messages programmatically
 
 The module exposes a method to register message providers which can contain dynamic values to suit your needs.\
-You can add **one provider** per locale key and variables using curved brackets are still replaced in your messages.
+You can add **one provider** per locale key and variables using curly brackets are still replaced in your messages.
 
 You can use it this way:
 ```javascript
