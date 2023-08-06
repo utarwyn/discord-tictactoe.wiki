@@ -1,5 +1,5 @@
 This module supports multiple languages by default!\
-But you can also choose to use a custom language file *(v3+ only)*.
+But you can also choose to use a custom language file or provide your messages programmatically *(v3+ only)*.
 
 ## Use an integrated language
 
@@ -27,3 +27,15 @@ Usage example:
 
 Check [english language file](https://github.com/utarwyn/discord-tictactoe/blob/next/config/locales/en.json ), copy its content and create a file by translating values based on your needs.\
 👋 Help me to make the module international by creating a PR with your language file! Thank you.
+
+## Provide messages programmatically
+
+The module exposes a method to register message providers which can contain dynamic values to suit your needs.\
+You can add **one provider** per locale key and variables using curved brackets are still replaced in your messages.
+
+You can use it this way:
+```javascript
+const bot = new TicTacToe({ language: 'en' });
+bot.addMessageProvider('game.title', () => 'Current date is ' + new Date());
+bot.login('MY_TOKEN').then(() => console.log('Bot is loaded'));
+```
