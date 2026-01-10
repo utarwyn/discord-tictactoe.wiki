@@ -1,7 +1,4 @@
-> 🚀 This page targets module versions **3.x** and **4.x**.\
-> ➡️ Are you using legacy module version 2? [Check this dedicated page](https://github.com/utarwyn/discord-tictactoe/wiki/Using-slash-command-in-V2).
-
-**Version 3+** of the module fully supports Discord slash commands by default! ✅\
+The module fully supports Discord slash commands by default! ✅\
 Check more info about them in the following blog post: https://discord.com/blog/slash-commands-are-here
 
 Module supports two options for handling slash command, choose the one you prefer!
