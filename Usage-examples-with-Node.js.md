@@ -1,4 +1,4 @@
-Here are some examples of the use of the module in **versions 2.\* and 3.\***.
+Here are some examples of the use of the module.
 
 The configurations used are indicative and you should customize them as you wish.\
 ➡️ Check [config.example.json](https://github.com/utarwyn/discord-tictactoe/blob/next/config/config.example.json) file to know all available configuration keys and default values.
