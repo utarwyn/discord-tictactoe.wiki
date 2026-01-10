@@ -9,14 +9,13 @@ Created by **Utarwyn** and awesome contributors.
 * [🖨 Choose your language](https://github.com/utarwyn/discord-tictactoe/wiki/Choose-your-language)
 * [🎯 Event handling system](https://github.com/utarwyn/discord-tictactoe/wiki/Event-handling-system)
 * [🔌 Usage examples with Node.js](https://github.com/utarwyn/discord-tictactoe/wiki/Usage-examples-with-Node.js)
-* [✨ Using slash command in v3 and v4](https://github.com/utarwyn/discord-tictactoe/wiki/Using-slash-command-in-V3-and-V4)
-* [🐳 ~~Using slash command in v2~~](https://github.com/utarwyn/discord-tictactoe/wiki/Using-slash-command-in-V2)
+* [✨ Using slash command](https://github.com/utarwyn/discord-tictactoe/wiki/Using-slash-command)
 
 
 ### Third party libraries
 
-* [discord.js](https://github.com/discordjs/discord.js) (v13+, v14+)
-* [typescript](https://github.com/microsoft/TypeScript) (v5.1+)
-* [eslint](https://github.com/eslint/eslint) (v8+)
-* [jest](https://github.com/facebook/jest) (v29+)
+* [discord.js](https://github.com/discordjs/discord.js) (v14+)
+* [typescript](https://github.com/microsoft/TypeScript) (v5.9+)
+* [eslint](https://github.com/eslint/eslint) (v9+)
+* [jest](https://github.com/facebook/jest) (v30+)
 * [prettier](https://github.com/prettier/prettier) (v3+)
