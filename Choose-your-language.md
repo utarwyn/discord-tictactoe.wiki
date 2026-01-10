@@ -16,7 +16,7 @@ Usage example:
 
 ## Use a custom language file
 
-From **version 3 of the module** you can use `file:` in the configuration value `language` to provide an external locale file with custom messages.
+You can also use `file:` in the configuration value `language` to provide an external locale file with custom messages.
 
 Usage example:
 ```json
